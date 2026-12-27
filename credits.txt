@@ -1,0 +1,49 @@
+KICKBACK 3, бета. Авторы и лицензии
+
+Модели людей, машин и оружия со Sketchfab, лицензия CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), доработаны для игры. Оригиналы открыты по ссылкам:
+
+- WIP3 The Worst Nightmare Sketchfast 7, 3DHaupt
+  https://sketchfab.com/3d-models/wip3-the-worst-nightmare-sketchfast-7-9c9e6d0beec64b0d8a3de76289be9550
+- Nathan Animated 003 - Walking 3D Man, Renderpeople
+  https://sketchfab.com/3d-models/nathan-animated-003-walking-3d-man-143a2b1ea5eb4385ae90a73657aca3bc
+- Sophia Animated 003 - Animated 3D Woman, Renderpeople
+  https://sketchfab.com/3d-models/sophia-animated-003-animated-3d-woman-dc448c3be0e74f96a55fb475a13433cf
+- Manuel Animated 001 - 3D Dancing Man, Renderpeople
+  https://sketchfab.com/3d-models/manuel-animated-001-3d-dancing-man-e65e0fef4e0743868c8d5bff36d61116
+- Claudia Rigged 002 - 3D Rigged Business Women, Renderpeople
+  https://sketchfab.com/3d-models/claudia-rigged-002-3d-rigged-business-women-c659bd0accab47c6bbe390cf822a2b92
+- Scanned rigged man Eric, 1-3D.com
+  https://sketchfab.com/3d-models/scanned-rigged-man-eric-d9ee4f1001af42c0a071a390ba187287
+- Police 3D Model, Aayush.Bhattarai
+  https://sketchfab.com/3d-models/police-3d-model-c02d07f380f74bd485a4820f0f5f7541
+- Negotiator '80 Cop Cruiser - Low poly model, Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/negotiator-80-cop-cruiser-low-poly-model-945fd09f513f4d1ab19b6388a7ea7323
+- Illinois '90 Taxi #1 - Low poly model, Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/illinois-90-taxi-1-low-poly-model-72d91f4bce814818b3cd1f2de60f8ef2
+- Riverside '88 - Low poly model, Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/riverside-88-low-poly-model-8509a7f82665442592627940b7a1cfab
+- Tozzo '98 Tuned - Low Poly model, Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/tozzo-98-tuned-low-poly-model-766fd3dd48a949a4817a918bed05604d
+- Thunderbolt '96 - Low Poly Model, Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/thunderbolt-96-low-poly-model-25a4ff2002834ec1b4441c57ecd7ca9f
+- Bokaroo '67 - Low poly model, Daniel Zhabotinsky
+  https://sketchfab.com/3d-models/bokaroo-67-low-poly-model-22015d1863d6455aa31cfd738b972c50
+- desert eagle  (FREE MODEL), javadbayat
+  https://sketchfab.com/3d-models/desert-eagle-free-model-32838f1430494894911b077ab281b6a7
+- Micro Uzi, untoucheddev
+  https://sketchfab.com/3d-models/micro-uzi-37eb29034d5442d5979a66ce9904962b
+
+Дома и мелочи на улице сделаны для игры.
+
+three.js, copyright 2010-2026 three.js authors, MIT License. https://github.com/mrdoob/three.js
+meshoptimizer, copyright 2016-2026 Arseny Kapoulkine, MIT License. https://github.com/zeux/meshoptimizer
+
+Characters rb_*.glb: Microsoft Rocketbox Avatar Library, https://github.com/microsoft/Microsoft-Rocketbox (converted and resized).
+
+MIT License. Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
