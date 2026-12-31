@@ -33,6 +33,29 @@ KICKBACK 3, бета. Авторы и лицензии
 - Micro Uzi, untoucheddev
   https://sketchfab.com/3d-models/micro-uzi-37eb29034d5442d5979a66ce9904962b
 
+Песни на радио. Перекодированы в m4a, лежат в папке radio открыто:
+
+- Группа «Группа», «Студент», CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  https://archive.org/details/chtozapankota
+- Группа «Группа», «Ипотека», CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  https://archive.org/details/chtozapankota
+- Группа «Группа», «Интернет», CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  https://archive.org/details/yourself-gruppa-album
+- Radiolaria, «Ураган», CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  https://archive.org/details/radiolaria-uragan
+- Radiolaria, «На землю падает дождь», CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  https://archive.org/details/radiolaria-uragan
+- Любовный скотч, «Ветер в метро», CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://archive.org/details/rubber-internet
+- Любовный скотч, «Где-то там», CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://archive.org/details/rubber-internet
+- Игорь Лазарев, «Лето», CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+  https://archive.org/details/prosto_smotri
+- The Room 23, «На запад», CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://archive.org/details/tr23pusto
+- анкап тян, «Утопия на пляже», CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  https://archive.org/details/frs022
+
 Дома и мелочи на улице сделаны для игры.
 
 three.js, copyright 2010-2026 three.js authors, MIT License. https://github.com/mrdoob/three.js
