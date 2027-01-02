@@ -32,6 +32,12 @@ KICKBACK 3, бета. Авторы и лицензии
   https://sketchfab.com/3d-models/desert-eagle-free-model-32838f1430494894911b077ab281b6a7
 - Micro Uzi, untoucheddev
   https://sketchfab.com/3d-models/micro-uzi-37eb29034d5442d5979a66ce9904962b
+- Boeing 737 100, helijah (перекрашен, упрощён)
+  https://sketchfab.com/3d-models/28e201042a8441f1bd4403578eda1231
+- Cessna 421 Golden Eagle, helijah (перекрашен, упрощён)
+  https://sketchfab.com/3d-models/3d933b6fd5b447dfbc65d05228bbe902
+- Cessna 172Kr (with cockpit) (ver III), TonyWony (упрощён)
+  https://sketchfab.com/3d-models/e104f0a64da5499d9b8b9d60dc896cf8
 
 Песни на радио. Перекодированы в m4a, лежат в папке radio открыто:
 
